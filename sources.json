@@ -57,5 +57,14 @@
     "https://www.eventbrite.it/o/ugidotnet-8579360054",
     "https://italiancpp.eventbrite.com/"
   ],
-  "custom": []
+  "custom": [
+    {
+      "meetupName": "Platmosphere",
+      "url": "https://platmosphere.com/register-now?pm_27_referral=mia_fintech",
+      "date": "2027-05-18T09:00:00+02:00",
+      "dateTo": "2027-05-18T18:00:00+02:00",
+      "title": "Platmosphere - Beyond the Loop",
+      "venue": "Talent Garden Calabiana"
+    }
+  ]
 }
