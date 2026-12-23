@@ -65,6 +65,14 @@
       "dateTo": "2027-05-18T18:00:00+02:00",
       "title": "Platmosphere - Beyond the Loop",
       "venue": "Talent Garden Calabiana"
+    },
+    {
+      "meetupName": "Funzia!",
+      "url": "https://funzia.dev",
+      "date": "2027-04-10T09:00:00+02:00",
+      "dateTo": "2027-04-10T18:00:00+02:00",
+      "title": "Funzia! - La conferenza italiana dedicata alla programmazione funzionale",
+      "venue": "Buildo"
     }
   ]
 }
